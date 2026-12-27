@@ -5,6 +5,7 @@
 RaidableBases brings a new endgame experience to Unturned by introducing procedurally generated, loot-filled bases for players to discover, attack and raid.
 
 Designed with both PvE and PvP communities in mind, RaidableBases gives server owners extensive control over raid difficulty, rewards, defenses, generation and automatic events.
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/8409d453-b5d6-423c-967b-5d0b00ae2843" />
 
 ## Features
 
