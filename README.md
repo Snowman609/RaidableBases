@@ -84,6 +84,7 @@ A complete command reference is included in the downloadable README.
 4. Select your preferred configuration profile.
 5. Install and validate the supplied procedural templates.
 6. Configure permissions, test raid generation and enable automatic events
+
    https://www.youtube.com/watch?v=YkPK24wJbnM Also a video guide on youtube.
 
 Detailed installation instructions are provided with every release.
