@@ -60,8 +60,7 @@ Raid sentries can be configured to remain hostile on native PvE servers.
 ### Player Discovery
 Players can locate active raid events using `/raids`, including information about nearby named map locations.
 
-<img width="1918" height="1080" alt="image" src="https://github.com/user-attachments/assets/ce7521a6-f080-44af-a985-6bc1b05f6a0f" />
-
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/44d57417-d072-47b0-8ca6-8d57556bda1f" />
 
 
 ## Commands
