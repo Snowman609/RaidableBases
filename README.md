@@ -86,6 +86,8 @@ A complete command reference is included in the downloadable README.
 6. Configure permissions, test raid generation and enable automatic events.
 
 Detailed installation instructions are provided with every release.
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/fb4ef5cb-e1c7-47f7-b9d2-19e460ce2865" />
+
 
 ## Requirements
 
