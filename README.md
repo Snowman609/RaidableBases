@@ -83,7 +83,8 @@ A complete command reference is included in the downloadable README.
 3. Install the included Harmony dependency into Rocket/Libraries if a compatible version is not already installed.
 4. Select your preferred configuration profile.
 5. Install and validate the supplied procedural templates.
-6. Configure permissions, test raid generation and enable automatic events.
+6. Configure permissions, test raid generation and enable automatic events
+   https://www.youtube.com/watch?v=YkPK24wJbnM Also a video guide on youtube.
 
 Detailed installation instructions are provided with every release.
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/fb4ef5cb-e1c7-47f7-b9d2-19e460ce2865" />
