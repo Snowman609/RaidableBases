@@ -26,9 +26,6 @@ Designed with both PvE and PvP communities in mind, RaidableBases gives server o
 - Unique underwater loot opportunities.
 - Configurable generation and spawning conditions.
 
-### Classified Blacksites
-Extremely rare, heavily defended underwater facilities containing exclusive high-tier rewards, including a specialized Shadowstalker Mk. II vault with additional ammunition.
-
 ### Advanced Loot System
 - Extensive customizable loot pools.
 - Easy, medium, hard, elite and exclusive Blacksite loot.
