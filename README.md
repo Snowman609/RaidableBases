@@ -107,6 +107,11 @@ Found a bug, compatibility issue or have a feature suggestion?
 
 Please report it through the [Issues](../../issues) section. Include your plugin version, map, server configuration and relevant screenshots or logs.
 
+I am not sure if this works on curated maps but every base map works but
+Pei has problems due to steep and uneven terrian.
+Washington/Russia/Germany/yukon work very well and most bases spawn well on those maps.
+there is also a buit in retry system that it trys again to spawn the base if a spawn fails in one place.
+
 ## Free for the Community
 
 RaidableBases is my first ever unturned plugin and i hope you all enjoy it feel free to say what you want about the plugin i want your feedback to make my next plugins better.
