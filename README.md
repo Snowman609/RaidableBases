@@ -108,6 +108,12 @@ Please report it through the [Issues](../../issues) section. Include your plugin
 
 ## Free for the Community
 
-RaidableBases is developed as a free project for the Unturned community, with the goal of providing an enjoyable and replayable raiding experience without requiring server owners to purchase a premium plugin.
+RaidableBases is my first ever unturned plugin and i hope you all enjoy it feel free to say what you want about the plugin i want your feedback to make my next plugins better.
 
-Thank you for supporting the project!
+I also have started making unturned mods i anly have one right now but im am planing on creating many more!
+
+This is my workshop page https://steamcommunity.com/id/AdamSmasher123/myworkshopfiles/ if you want to check it out feel free to!
+
+You can also leave comments on my steam profile if you would want to talk about the plugin that way.
+
+Thank you for supporting my project!
