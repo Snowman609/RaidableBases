@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{178B3AC8-12B0-4F8A-BF8D-CA320E0EB926}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>RaidableBases</RootNamespace>
+    <AssemblyName>RaidableBases</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="0Harmony, Version=2.4.3.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\packages\Lib.Harmony.2.4.3\lib\net48\0Harmony.dll</HintPath>
+    </Reference>
+    <Reference Include="Assembly-CSharp">
+      <HintPath>..\..\References\Assembly-CSharp.dll</HintPath>
+    </Reference>
+    <Reference Include="com.rlabrecque.steamworks.net">
+      <HintPath>..\..\References\com.rlabrecque.steamworks.net.dll</HintPath>
+    </Reference>
+    <Reference Include="Newtonsoft.Json, Version=13.0.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed, processorArchitecture=MSIL">
+      <HintPath>..\packages\Newtonsoft.Json.13.0.3\lib\net45\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="Rocket.API">
+      <HintPath>..\..\References\Rocket.API.dll</HintPath>
+    </Reference>
+    <Reference Include="Rocket.Core">
+      <HintPath>..\..\References\Rocket.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="Rocket.Unturned">
+      <HintPath>..\..\References\Rocket.Unturned.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Xml" />
+    <Reference Include="UnityEngine">
+      <HintPath>..\..\References\UnityEngine.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.CoreModule">
+      <HintPath>..\..\References\UnityEngine.CoreModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.PhysicsModule">
+      <HintPath>..\..\References\UnityEngine.PhysicsModule.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Commands\CommandRaids.cs" />
+    <Compile Include="Managers\ActiveBaseManager.cs" />
+    <Compile Include="Managers\ActiveBasePersistence.cs" />
+    <Compile Include="Managers\ActiveDefenseManager.cs" />
+    <Compile Include="Managers\AdvancedGeometryManager.cs" />
+    <Compile Include="Managers\BaseSpawner.cs" />
+    <Compile Include="Managers\BlacksiteManager.cs" />
+    <Compile Include="Managers\MultiLevelBaseManager.cs" />
+    <Compile Include="Managers\MultiLevelLayout.cs" />
+    <Compile Include="Managers\PerimeterDefenseManager.cs" />
+    <Compile Include="Managers\ProceduralArchetypes.cs" />
+    <Compile Include="Managers\ProceduralBaseManager.cs" />
+    <Compile Include="Managers\ProceduralEventGenerator.cs" />
+    <Compile Include="Managers\ProceduralInteriorManager.cs" />
+    <Compile Include="Managers\ProceduralLayout.cs" />
+    <Compile Include="Managers\ProceduralStorageManager.cs" />
+    <Compile Include="Managers\PveCompatibilityManager.cs" />
+    <Compile Include="Managers\PveRaidSentryManager.cs" />
+    <Compile Include="Managers\RaidDiscoveryManager.cs" />
+    <Compile Include="Managers\RaidDiscoverySettings.cs" />
+    <Compile Include="Managers\RaidEventManager.cs" />
+    <Compile Include="Managers\RaidEventSettings.cs" />
+    <Compile Include="Managers\RaidLandmarkManager.cs" />
+    <Compile Include="Managers\RaidLootManager.cs" />
+    <Compile Include="Managers\RaidLootSettings.cs" />
+    <Compile Include="Managers\RaidSettings.cs" />
+    <Compile Include="Managers\RaidXmlRecovery.cs" />
+    <Compile Include="Managers\RandomSiteManager.cs" />
+    <Compile Include="Managers\SkySiteManager.cs" />
+    <Compile Include="Managers\TemplatManager.cs" />
+    <Compile Include="Managers\TerrainManager.cs" />
+    <Compile Include="Managers\UnderwaterSiteManager.cs" />
+    <Compile Include="Models\ActiveBase.cs" />
+    <Compile Include="Models\BaseTemplates.cs" />
+    <Compile Include="RaidableBasesPlugin.cs" />
+    <Compile Include="Commands\CommandRB.cs" />
+    <Compile Include="Managers\BaseScanner.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="packages.config" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
